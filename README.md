@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="AD Attack & Detection Lab — ISOLATED ACTIVE DIRECTORY · ATTACK TELEMETRY · DETECTION" width="100%" />
+  <img src="./readme-banner.svg" alt="AD Attack &amp; Detection Lab — ISOLATED DOMAIN · EVENT TELEMETRY · DETECTION ENGINEERING" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Active_Directory-171717?style=for-the-badge&labelColor=14B8A6" alt="Active Directory" />
-  <img src="https://img.shields.io/badge/Red_Team-171717?style=for-the-badge&labelColor=14B8A6" alt="Red Team" />
-  <img src="https://img.shields.io/badge/Blue_Team-171717?style=for-the-badge&labelColor=14B8A6" alt="Blue Team" />
-  <img src="https://img.shields.io/badge/Detection-171717?style=for-the-badge&labelColor=14B8A6" alt="Detection" />
+  <img src="https://img.shields.io/badge/Isolated_AD_Domain_%C2%B7_Planned-14B8A6?style=for-the-badge&labelColor=171717" alt="Isolated AD Domain · Planned" />
+  <img src="https://img.shields.io/badge/Attack_Telemetry_%C2%B7_Planned-F97316?style=for-the-badge&labelColor=171717" alt="Attack Telemetry · Planned" />
+  <img src="https://img.shields.io/badge/Event_Normalisation_%C2%B7_Planned-60A5FA?style=for-the-badge&labelColor=171717" alt="Event Normalisation · Planned" />
+  <img src="https://img.shields.io/badge/Detection_Rules_%C2%B7_Planned-34D399?style=for-the-badge&labelColor=171717" alt="Detection Rules · Planned" />
+  <img src="https://img.shields.io/badge/ATT%26CK_Mapping_%C2%B7_Planned-A78BFA?style=for-the-badge&labelColor=171717" alt="ATT&amp;CK Mapping · Planned" />
 </p>
 
 <p align="center">
