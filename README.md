@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="96" height="96" alt="Active Directory event graph" />
+  <img src="./logo.svg" width="100%" alt="AD Attack & Detection Lab project banner" />
 </p>
 <h1 align="center">Active Directory — Attack & Detection Lab</h1>
 <p align="center"><strong>Turn controlled activity into testable detections.</strong></p>
