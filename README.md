@@ -1,10 +1,13 @@
-# ⌘ Active Directory — Attack & Detection Lab
+<p align="center"><img src="./logo.svg" width="76" alt="Active Directory telemetry flow mark" /></p>
+
+<h1 align="center">Active Directory — Attack &amp; Detection Lab</h1>
+<p align="center"><strong>Simulate deliberately. Collect the evidence. Engineer the detection.</strong></p>
 
 An isolated lab concept for studying how controlled Active Directory attack simulations appear in Windows telemetry, and how those events can be turned into testable detections.
 
-**Stage: planning.** The lab, simulations, parser, detection rules and reporting pipeline have not been implemented yet.
+**Stage: planning.** The lab, simulations, parser, detection rules and reporting pipeline have not been implemented.
 
-## Investigation loop
+## The investigation cycle
 
 ```text
 Isolated AD environment
@@ -22,7 +25,7 @@ Incident timeline and review
 Scenario replay and validation
 ```
 
-## Intended work
+## Planned lab work
 
 - Define an isolated domain topology and its trust boundaries.
 - Select repeatable, authorised attack scenarios for lab systems only.
@@ -33,7 +36,7 @@ Scenario replay and validation
 - Test every rule against positive and benign fixtures.
 - Map detections to MITRE ATT&CK only when the mapping is justified.
 
-## What a detection must document
+## What every detection must explain
 
 A completed rule should specify its required event source and fields, rationale, severity, confidence, evidence, ATT&CK mapping (if verified), positive fixture, negative fixture, false-positive cases and known visibility gaps.
 
