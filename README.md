@@ -1,14 +1,14 @@
 <h1 align="center">AD Attack & Detection Lab</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=ACTIVE-DIRECTORY%20%20%C2%B7%20%20RED-TEAM%20%20%C2%B7%20%20BLUE-TEAM%20%20%C2%B7%20%20DETECTION-ENGINEERING" alt="active-directory, red-team, blue-team, detection-engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=900&lines=ACTIVE-DIRECTORY%20%20%C2%B7%20%20WINDOWS-TELEMETRY%20%20%C2%B7%20%20DETECTION-ENGINEERING%20%20%C2%B7%20%20RED-TEAM-BLUE-TEAM" alt="ACTIVE-DIRECTORY, WINDOWS-TELEMETRY, DETECTION-ENGINEERING, RED-TEAM-BLUE-TEAM" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ACTIVE-DIRECTORY-171717?style=for-the-badge&labelColor=E53935" alt="active-directory" />
-  <img src="https://img.shields.io/badge/RED-TEAM-171717?style=for-the-badge&labelColor=E53935" alt="red-team" />
-  <img src="https://img.shields.io/badge/BLUE-TEAM-171717?style=for-the-badge&labelColor=E53935" alt="blue-team" />
-  <img src="https://img.shields.io/badge/DETECTION-ENGINEERING-171717?style=for-the-badge&labelColor=E53935" alt="detection-engineering" />
+  <img src="https://img.shields.io/badge/ACTIVE-DIRECTORY-171717?style=for-the-badge&labelColor=14B8A6" alt="ACTIVE DIRECTORY" />
+  <img src="https://img.shields.io/badge/WINDOWS-TELEMETRY-171717?style=for-the-badge&labelColor=14B8A6" alt="WINDOWS TELEMETRY" />
+  <img src="https://img.shields.io/badge/DETECTION-ENGINEERING-171717?style=for-the-badge&labelColor=14B8A6" alt="DETECTION ENGINEERING" />
+  <img src="https://img.shields.io/badge/RED-TEAM-BLUE-TEAM-171717?style=for-the-badge&labelColor=14B8A6" alt="RED TEAM BLUE TEAM" />
 </p>
 
 <p align="center">
