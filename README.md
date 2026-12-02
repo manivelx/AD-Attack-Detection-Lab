@@ -1,16 +1,23 @@
+<h1 align="center">AD Attack & Detection Lab</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=AD%20Attack%20%26%20Detection%20Lab&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=ACTIVE%20DIRECTORY%20%C2%B7%20RED%20TEAM%20%2F%20BLUE%20TEAM&descAlignY=70&descSize=14" alt="AD Attack & Detection Lab — ACTIVE DIRECTORY · RED TEAM / BLUE TEAM" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=ACTIVE-DIRECTORY%20%20%C2%B7%20%20RED-TEAM%20%20%C2%B7%20%20BLUE-TEAM%20%20%C2%B7%20%20DETECTION-ENGINEERING" alt="active-directory, red-team, blue-team, detection-engineering" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
-  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
-  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/ACTIVE-DIRECTORY-171717?style=for-the-badge&labelColor=E53935" alt="active-directory" />
+  <img src="https://img.shields.io/badge/RED-TEAM-171717?style=for-the-badge&labelColor=E53935" alt="red-team" />
+  <img src="https://img.shields.io/badge/BLUE-TEAM-171717?style=for-the-badge&labelColor=E53935" alt="blue-team" />
+  <img src="https://img.shields.io/badge/DETECTION-ENGINEERING-171717?style=for-the-badge&labelColor=E53935" alt="detection-engineering" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/manivelx">GITHUB</a> · <a href="https://manivelx.github.io">PORTFOLIO</a>
 </p>
 
 ---
 
-> An isolated Active Directory security lab for controlled attack simulation, telemetry analysis, detection engineering, and evidence-backed investigation.
+An isolated Active Directory security lab for controlled attack simulation, telemetry analysis, detection engineering, and evidence-backed investigation.
 
 **Status:** Planning repository; implementation has not started.  
 **Project focus:** Active Directory security, authorised offensive testing, defensive detection, incident investigation.  
