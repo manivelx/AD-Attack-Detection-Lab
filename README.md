@@ -21,7 +21,6 @@
 **Implementation language:** To be selected after the lab and parser requirements are specified.
 
 <h2 align="center">• purpose •</h2>
-<hr />
 
 This project is intended to demonstrate both sides of an Active Directory security workflow:
 
@@ -30,7 +29,6 @@ This project is intended to demonstrate both sides of an Active Directory securi
 The goal is not to publish a collection of attack commands. The goal is to build a repeatable lab where each selected scenario has known telemetry and a tested defensive detection.
 
 <h2 align="center">• intended capabilities •</h2>
-<hr />
 
 - Document an isolated Active Directory lab and its trust boundaries.
 - Run repeatable, authorised attack simulations against lab systems only.
@@ -43,7 +41,6 @@ The goal is not to publish a collection of attack commands. The goal is to build
 - Evaluate detections against both attack scenarios and benign activity.
 
 <h2 align="center">• proposed workflow •</h2>
-<hr />
 
     Isolated AD lab
       -> documented scenario
@@ -57,7 +54,6 @@ The goal is not to publish a collection of attack commands. The goal is to build
       -> scenario replay and validation
 
 <h2 align="center">• detection engineering principles •</h2>
-<hr />
 
 Each detection should eventually include:
 - Stable rule ID and clear rationale.
@@ -72,7 +68,6 @@ Each detection should eventually include:
 The project may adopt the portfolio's shared JSON alert vocabulary (alert ID, timestamp, source project, rule ID, severity, ATT&CK references, entities, evidence, explanation, and confidence). Project-specific event fields should remain explicit.
 
 <h2 align="center">• scope boundaries •</h2>
-<hr />
 
 - All active testing stays inside an isolated lab that the operator owns or is authorised to use.
 - No third-party domain, tenant, or production environment is a target.
@@ -81,7 +76,6 @@ The project may adopt the portfolio's shared JSON alert vocabulary (alert ID, ti
 - Keep raw evidence traceable while redacting secrets and personal data from published examples.
 
 <h2 align="center">• decisions still required •</h2>
-<hr />
 
 This repository is intentionally not pretending that its lab design is settled. Before implementation, the following must be approved and documented:
 
@@ -93,6 +87,5 @@ This repository is intentionally not pretending that its lab design is settled. 
 6. Ground-truth format and evaluation procedure.
 
 <h2 align="center">• current status •</h2>
-<hr />
 
 No lab, attack simulation, parser, detection rule, or report generator is implemented yet. See ROADMAP.md for the planning gates. Features remain planned until code, tests, and reproducible lab evidence exist.
