@@ -1,10 +1,10 @@
-<p align="center"><img src="./logo.svg" width="54" alt="Active Directory — Attack &amp; Detection Lab symbol" /></p>
+<p align="center"><img src="./logo.svg" width="64" alt="Active Directory — Attack &amp; Detection Lab symbol" /></p>
 <h1 align="center">Active Directory — Attack &amp; Detection Lab</h1>
 <p align="center"><strong>Turn controlled activity into testable detections.</strong></p>
 <p align="center">
-<img src="https://img.shields.io/badge/Active_Directory-14B8A6?style=flat-square&labelColor=171717" alt="Active Directory" />
-<img src="https://img.shields.io/badge/Windows_Event_Logs-60A5FA?style=flat-square&labelColor=171717" alt="Windows Event Logs" />
-<img src="https://img.shields.io/badge/Detection_Engineering-F97316?style=flat-square&labelColor=171717" alt="Detection Engineering" />
+<img src="https://img.shields.io/badge/Active_Directory-14B8A6?style=flat&labelColor=20232a" alt="Active Directory" />
+<img src="https://img.shields.io/badge/Windows_Event_Logs-60A5FA?style=flat&labelColor=20232a" alt="Windows Event Logs" />
+<img src="https://img.shields.io/badge/Detection_Engineering-F97316?style=flat&labelColor=20232a" alt="Detection Engineering" />
 </p>
 
 An isolated lab concept for studying how controlled Active Directory attack simulations appear in Windows telemetry, and how those events can become testable detections. The repository is currently in planning; implementation has not started.
